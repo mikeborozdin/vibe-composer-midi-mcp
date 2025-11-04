@@ -6,6 +6,10 @@
 - Multi track - not just a piano, but the whole band
 - Also can output to a software or a hardware synthesizer for a better sound!
 
+<a href="https://glama.ai/mcp/servers/@mikeborozdin/vibe-composer-midi-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@mikeborozdin/vibe-composer-midi-mcp/badge" alt="Vibe Composer MIDI MCP server" />
+</a>
+
 # Complete example on YouTube
 
 [Complete example](https://www.youtube.com/watch?v=8Sbbf874YWQ)
