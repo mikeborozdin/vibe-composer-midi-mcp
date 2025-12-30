@@ -13,7 +13,7 @@
     "composition"
   ],
   "homepage": "https://github.com/mikeborozdin/vibe-composer-midi-mcp",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "scripts": {
     "dev": "tsx --watch ./dev/mcp-server.http.ts",
     "build": "rm -rf ./dist && tsc"
